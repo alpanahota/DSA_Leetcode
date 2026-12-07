@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/alpanahota/DSA_Leetcode/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/alpanahota/DSA_Leetcode/tree/master/0027-remove-element) |
 | [0073-set-matrix-zeroes](https://github.com/alpanahota/DSA_Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0136-single-number](https://github.com/alpanahota/DSA_Leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/alpanahota/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/alpanahota/DSA_Leetcode/tree/master/0217-contains-duplicate) |
 | [0705-design-hashset](https://github.com/alpanahota/DSA_Leetcode/tree/master/0705-design-hashset) |
@@ -79,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2965-find-missing-and-repeated-values](https://github.com/alpanahota/DSA_Leetcode/tree/master/2965-find-missing-and-repeated-values) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/alpanahota/DSA_Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
